@@ -33,7 +33,7 @@ jobs:
       github.event_name == 'push'
     steps:
       - name: Harden the runner
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # ratchet:step-security/harden-runner@v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # ratchet:step-security/harden-runner@v2.24.0
         with:
           egress-policy: audit
           allowed-endpoints: ${{ vars.ALLOWED_ENDPOINTS }}
@@ -90,7 +90,7 @@ jobs:
       pull-requests: read
     steps:
       - name: Harden the runner
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # ratchet:step-security/harden-runner@v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # ratchet:step-security/harden-runner@v2.24.0
         with:
           egress-policy: audit
           allowed-endpoints: ${{ vars.ALLOWED_ENDPOINTS }}
@@ -121,7 +121,7 @@ jobs:
       security-events: write
     steps:
       - name: Harden the runner
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # ratchet:step-security/harden-runner@v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # ratchet:step-security/harden-runner@v2.24.0
         with:
           egress-policy: audit
           allowed-endpoints: ${{ vars.ALLOWED_ENDPOINTS }}
