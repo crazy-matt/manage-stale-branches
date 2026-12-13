@@ -135,5 +135,6 @@ jobs:
           format: github
           output: sbom.json
           trivy-config: .security/trivy.yaml
+          version: v0.77.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
