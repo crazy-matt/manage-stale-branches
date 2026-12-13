@@ -166,6 +166,7 @@ jobs:
           scan-type: fs
           format: cyclonedx
           output: sbom.json
+          version: v0.77.0
       - name: Upload release artifacts
         if: hashFiles('sbom.json') != ''
         env:
