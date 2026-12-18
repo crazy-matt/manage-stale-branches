@@ -63,7 +63,7 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v7.0.1
       # https://github.com/googleapis/release-please-action?tab=readme-ov-file#action-inputs
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # ratchet:googleapis/release-please-action@v5.0.0
+      - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # ratchet:googleapis/release-please-action@v5.0.2
         id: release
         with:
           config-file: .github/release-please-config.json
