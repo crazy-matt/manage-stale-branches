@@ -26,7 +26,7 @@ jobs:
       contents: read
     steps:
       - name: Harden the runner
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # ratchet:step-security/harden-runner@v2.24.0
+        uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # ratchet:step-security/harden-runner@v2.24.1
         with:
           egress-policy: audit
           allowed-endpoints: ${{ vars.ALLOWED_ENDPOINTS }}
@@ -56,14 +56,14 @@ jobs:
       pull-requests: write
     steps:
       - name: Harden the runner
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # ratchet:step-security/harden-runner@v2.24.0
+        uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # ratchet:step-security/harden-runner@v2.24.1
         with:
           egress-policy: audit
           allowed-endpoints: ${{ vars.ALLOWED_ENDPOINTS }}
       - name: Checkout repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v7.0.1
       # https://github.com/googleapis/release-please-action?tab=readme-ov-file#action-inputs
-      - uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # ratchet:googleapis/release-please-action@v5.0.3
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # ratchet:googleapis/release-please-action@v5.0.4
         id: release
         with:
           config-file: .github/release-please-config.json
@@ -138,7 +138,7 @@ jobs:
       contents: write
     steps:
       - name: Harden the runner
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # ratchet:step-security/harden-runner@v2.24.0
+        uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # ratchet:step-security/harden-runner@v2.24.1
         with:
           egress-policy: audit
           allowed-endpoints: ${{ vars.ALLOWED_ENDPOINTS }}
